@@ -1,0 +1,13 @@
+{
+  "name": "website-png-studio",
+  "version": "1.0.0",
+  "description": "Luxurious architecture studio website for PNG Studio",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx -y http-server ./ -p 3000",
+    "dev": "npx -y http-server ./ -p 3000"
+  },
+  "keywords": [],
+  "author": "PNG Studio",
+  "license": "ISC"
+}

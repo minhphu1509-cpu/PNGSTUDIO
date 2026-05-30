@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PNG Studio - Văn phòng kiến trúc cao cấp chuyên thiết kế biệt thự nghỉ dưỡng, nhà ở đương đại và không gian nội thất cảm xúc tại Đà Nẵng, Việt Nam.">
+  <meta name="keywords" content="kiến trúc, thiết kế biệt thự, thiết kế nội thất, PNG Studio, thiết kế nhà đẹp đà nẵng, kiến trúc tối giản">
+  <meta name="author" content="PNG Studio">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PNG Studio | Văn Phòng Kiến Trúc Cao Cấp &amp; Đương Đại">
+  <meta property="og:description" content="Khám phá các tuyệt tác kiến trúc tối giản, biệt thự nghỉ dưỡng sang trọng giao hòa với thiên nhiên của PNG Studio.">
+  <meta property="og:image" content="assets/images/project1_hero.jpg">
+  
+  <title>PNG Studio | Văn Phòng Kiến Trúc Cao Cấp &amp; Đương Đại</title>
+
+  <!-- Cascading Style Sheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <!-- Custom Cursor Elements (Signature Godly.website Interaction) -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-circle"></div>
+
+  <!-- Smooth Page Transition Slide -->
+  <div id="page-transition"></div>
+
+  <!-- Global Header Navigation -->
+  <header class="global-header">
+    <div class="container nav-container">
+      <a href="#/" class="brand-logo" id="header-logo">
+        PNG STUDIO<span class="dot">.</span>
+      </a>
+
+      <!-- Desktop Links -->
+      <nav class="main-navigation" id="desktop-nav">
+        <ul>
+          <li><a href="#/" class="nav-link" id="nav-item-home">Trang chủ</a></li>
+          <li><a href="#/projects" class="nav-link" id="nav-item-projects">Dự án</a></li>
+          <li><a href="#/services" class="nav-link" id="nav-item-services">Dịch vụ</a></li>
+          <li><a href="#/about" class="nav-link" id="nav-item-about">Giới thiệu</a></li>
+          <li><a href="#/contact" class="nav-link" id="nav-item-contact">Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action items: Dark/Light Mode & Hamburger -->
+      <div class="header-actions">
+        <div class="theme-switch-wrapper">
+          <label class="theme-switch" for="theme-toggle">
+            <input type="checkbox" id="theme-toggle">
+            <div class="theme-slider"></div>
+          </label>
+        </div>
+
+        <button class="menu-toggle" id="menu-toggle-btn" aria-label="Mở menu điều hướng">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay -->
+  <div class="mobile-nav-overlay" id="mobile-nav">
+    <ul>
+      <li><a href="#/" class="nav-link">Trang chủ</a></li>
+      <li><a href="#/projects" class="nav-link">Dự án</a></li>
+      <li><a href="#/services" class="nav-link">Dịch vụ</a></li>
+      <li><a href="#/about" class="nav-link">Giới thiệu</a></li>
+      <li><a href="#/contact" class="nav-link">Liên hệ</a></li>
+    </ul>
+  </div>
+
+  <!-- SPA Target Container -->
+  <main id="main-content">
+    <!-- Dynanically populated by router.js -->
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="global-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand reveal-item">
+          <a href="#/" class="brand-logo">PNG STUDIO<span class="dot">.</span></a>
+          <p class="margin-top-sm">
+            Chúng tôi kiến tạo các không gian sống đương đại, tinh gọn và tràn ngập cảm xúc từ các vật liệu thô mộc bền vững.
+          </p>
+          
+          <!-- Newsletter Minimalist Widget -->
+          <div class="newsletter-box">
+            <form id="newsletter-form" class="newsletter-form">
+              <input type="email" required placeholder="Đăng ký nhận bản tin..." class="newsletter-input" id="newsletter-email" aria-label="Địa chỉ email đăng ký">
+              <button type="submit" class="newsletter-btn">Gửi</button>
+            </form>
+            <div id="newsletter-feedback" class="newsletter-feedback"></div>
+          </div>
+        </div>
+
+        <div class="footer-nav reveal-item">
+          <h4>Khám phá</h4>
+          <ul>
+            <li><a href="#/" class="link-hover">Trang chủ</a></li>
+            <li><a href="#/projects" class="link-hover">Dự án tiêu biểu</a></li>
+            <li><a href="#/services" class="link-hover">Quy trình dịch vụ</a></li>
+            <li><a href="#/about" class="link-hover">Về studio</a></li>
+            <li><a href="#/contact" class="link-hover">Liên hệ thiết kế</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact reveal-item">
+          <h4>Liên hệ</h4>
+          <p>
+            Văn phòng: 06 Nguyễn Bính, Phường Vĩ Dạ, Tp Huế, Việt Nam.
+          </p>
+          <p>
+            Hotline: <a href="tel:0913774502" class="link-hover">0913774502</a>
+          </p>
+          <p>
+            Email: <a href="mailto:pngstudio.info@gmail.com" class="link-hover">pngstudio.info@gmail.com</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 PNG Studio. Tất cả các quyền được bảo lưu. <a href="#/admin" class="link-hover" style="margin-left: 1rem; opacity: 0.5;">[Quản trị]</a></p>
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="social-link link-hover">Instagram</a>
+          <a href="https://facebook.com" target="_blank" rel="noopener" class="social-link link-hover">Facebook</a>
+          <a href="https://pinterest.com" target="_blank" rel="noopener" class="social-link link-hover">Pinterest</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-link link-hover">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Dexie.js (High-end IndexedDB Wrapper) -->
+  <script src="https://unpkg.com/dexie@3.2.4/dist/dexie.js"></script>
+
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+
+  <!-- Application Logic Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
